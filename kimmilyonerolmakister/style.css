@@ -1,0 +1,41 @@
+body { 
+    font-family: 'Arial', sans-serif; 
+    background-color: #0c1226; color: white; margin: 0;
+    display: flex; justify-content: center; align-items: center; height: 100vh;
+}
+
+#oyun-alani, #baslangic-ekrani { 
+    background-color: #1a2544; width: 650px; padding: 40px; 
+    border-radius: 20px; border: 3px solid #f1c40f; text-align: center;
+    box-shadow: 0 0 50px rgba(0,0,0,0.5);
+}
+
+.joker-grubu { margin-bottom: 25px; display: flex; justify-content: center; gap: 15px; }
+.joker-btn { 
+    background: linear-gradient(to bottom, #3498db, #2980b9); 
+    color: white; border: 2px solid #fff; padding: 12px 20px; 
+    cursor: pointer; border-radius: 25px; font-weight: bold; 
+}
+.joker-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+
+.ust-bilgi { display: flex; justify-content: space-between; margin-bottom: 30px; color: #f1c40f; font-size: 22px; font-weight: bold; }
+#sure-kutu { color: #e74c3c; font-size: 32px; }
+
+#soru-metni { font-size: 1.4rem; margin-bottom: 35px; min-height: 100px; display: flex; align-items: center; justify-content: center; }
+
+.siklar-alani { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.sik-btn { 
+    background: #2c3e50; color: white; border: 1px solid #3498db; 
+    padding: 18px; border-radius: 10px; cursor: pointer; text-align: left; font-size: 1.1rem;
+}
+
+.bekleme { background: #f39c12 !important; color: black; }
+.dogru { background: #27ae60 !important; border-color: #fff; }
+.yanlis { background: #c0392b !important; border-color: #fff; }
+
+.modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 999; }
+.modal-icerik { 
+    background: #1a2544; width: 320px; margin: 15% auto; padding: 25px; 
+    border-radius: 15px; border: 2px solid #f1c40f; 
+}
+.modal-icerik button { width: 100%; margin: 8px 0; padding: 12px; background: #3498db; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; }

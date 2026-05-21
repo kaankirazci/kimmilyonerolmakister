@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Milyoner 2026 - 5 Milyon TL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="baslangic-ekrani">
+        <h1 style="color:#f1c40f">MİLYONER 2026</h1>
+        <p>Büyük Ödül: 5.000.000 TL</p>
+        <button class="joker-btn" style="padding: 20px 40px; font-size: 1.5rem;" onclick="oyunuGercektenBaslat()">YARIŞMAYA BAŞLA</button>
+    </div>
+
+    <div id="oyun-alani" style="display:none;">
+        <div id="ana-ekran">
+            <div class="joker-grubu">
+                <button id="j-50" class="joker-btn" onclick="jokerElliElli()">50:50</button>
+                <button id="j-seyirci" class="joker-btn" onclick="jokerSeyirci()">SEYİRCİ</button>
+                <button id="j-telefon" class="joker-btn" onclick="rehberAc()">TELEFON</button>
+                <button id="j-cekil" class="joker-btn" style="background: #e67e22;" onclick="cekil()">ÇEKİL</button>
+            </div>
+
+            <div class="ust-bilgi">
+                <div id="odul-metni">Hedef: 0 TL</div>
+                <div id="sure-kutu">--</div>
+            </div>
+
+            <div id="soru-metni">Yükleniyor...</div>
+            
+            <div class="siklar-alani">
+                <button id="btn-0" class="sik-btn" onclick="cevapla(0)"></button>
+                <button id="btn-1" class="sik-btn" onclick="cevapla(1)"></button>
+                <button id="btn-2" class="sik-btn" onclick="cevapla(2)"></button>
+                <button id="btn-3" class="sik-btn" onclick="cevapla(3)"></button>
+            </div>
+        </div>
+
+        <div id="sonuc-ekrani" style="display:none;">
+            <h2 id="mesaj">OYUN BİTTİ</h2>
+            <h1 id="toplam-odul">0 TL</h1>
+            <button class="joker-btn" style="background:#f1c40f; color:black; margin-top:20px;" onclick="location.reload()">YENİDEN BAŞLA</button>
+        </div>
+    </div>
+
+    <div id="rehber-modal" class="modal">
+        <div class="modal-icerik">
+            <h3>Kimi Aramak İstersiniz?</h3>
+            <button onclick="jokerTelefon('Mürsel Ozan İNCETAŞ')">Mürsel Ozan İNCETAŞ</button>
+            <button onclick="jokerTelefon('Raziye DEMİRALAY')">Raziye DEMİRALAY</button>
+            <button onclick="jokerTelefon('Murat MERİÇELLİ')">Murat MERİÇELLİ</button>
+        </div>
+    </div>
+
+    <audio id="oyun-sesi"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
